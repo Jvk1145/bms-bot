@@ -1,0 +1,29 @@
+{
+  "owner": 8836919841,
+  "offset": 732519245,
+  "watches": [
+    {
+      "url": "https://in.bookmyshow.com/movies/hyderabad/avengers-doomsday/buytickets/ET00526287/20261217?etCodes=*&language=english&refEventCode=ET00526287",
+      "label": "Thu 17 Dec"
+    },
+    {
+      "url": "https://in.bookmyshow.com/movies/hyderabad/avengers-doomsday/buytickets/ET00526287/20261218?etCodes=*&language=english&refEventCode=ET00526287",
+      "label": "Fri 18 Dec"
+    },
+    {
+      "url": "https://in.bookmyshow.com/movies/hyderabad/avengers-doomsday/buytickets/ET00526287/20261219?etCodes=*&language=english&refEventCode=ET00526287",
+      "label": "Sat 19 Dec"
+    },
+    {
+      "url": "https://in.bookmyshow.com/movies/hyderabad/avengers-doomsday/buytickets/ET00526287/20261220?etCodes=*&language=english&refEventCode=ET00526287",
+      "label": "Sun 20 Dec"
+    }
+  ],
+  "pages": {},
+  "last_status": "Last check 12 Dec 11:02 PM:\nThu 17 Dec: BookMyShow blocked the check\nFri 18 Dec: BookMyShow blocked the check\nSat 19 Dec: BookMyShow blocked the check\nSun 20 Dec: BookMyShow blocked the check",
+  "blocked_alerted": true,
+  "muted": false,
+  "paused": false,
+  "strict": false,
+  "last_call": 1797094074.034646
+}
